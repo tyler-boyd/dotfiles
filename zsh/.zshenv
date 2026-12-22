@@ -2,6 +2,7 @@ export PATH=$HOME/bin:/usr/local/bin:$PATH
 export PATH="$HOME/.cargo/bin:$PATH"
 export PATH="$PATH:$HOME/.dotnet/tools"
 export PATH="$PATH:/Users/tylerboyd/bin/openapitools/"
+export PATH="$HOME/.asdf/shims:$PATH"
 
 export ANDROID_HOME=/Users/$USER/Library/Android/sdk
 export PATH="$PATH:$ANDROID_HOME/tools:$ANDROID_HOME/platform-tools"
@@ -16,5 +17,3 @@ if [[ ! -s $brewcache ]]; then
   brew shellenv >| $brewcache
 fi
 source $brewcache
-
-. /opt/homebrew/opt/asdf/libexec/asdf.sh
